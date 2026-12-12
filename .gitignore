@@ -1,0 +1,14 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+*.local
+
+# Tests and caches
+e2e/.tmp/
+test-results/
+playwright-report/

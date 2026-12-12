@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Finn avatar">
+<defs>
+<linearGradient id="a14bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BBF7D0"/><stop offset="1" stop-color="#A5F3FC"/></linearGradient>
+<clipPath id="a14c"><circle cx="60" cy="60" r="60"/></clipPath>
+</defs>
+<g clip-path="url(#a14c)">
+<rect width="120" height="120" fill="url(#a14bg)"/>
+<circle cx="18" cy="22" r="14" fill="#fff" opacity="0.25"/>
+
+<path d="M18 122 C20 99 38 90 60 90 C82 90 100 99 102 122Z" fill="#2563EB"/>
+<path d="M50 90 Q60 99 70 90" fill="#fff" opacity="0.25"/>
+<rect x="52" y="76" width="16" height="16" rx="6" fill="#F6C7A3"/>
+<rect x="52" y="80" width="16" height="6" fill="#000" opacity="0.08"/>
+<ellipse cx="37.5" cy="62" rx="4.5" ry="6" fill="#F6C7A3"/>
+<ellipse cx="82.5" cy="62" rx="4.5" ry="6" fill="#F6C7A3"/>
+<ellipse cx="60" cy="58" rx="22.5" ry="25" fill="#F6C7A3"/>
+<path d="M37 56 C35 35 47 27 60 27 C74 27 86 35 83 56 C80 46 71 39 60 40 C49 40 40 46 37 56Z" fill="#C2410C"/>
+<circle cx="45" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+<circle cx="75" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+
+<circle cx="51" cy="60" r="2.8" fill="#2A1E3F"/><path d="M65 61 Q69 56 73 61" fill="none" stroke="#2A1E3F" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M51 69 Q60 81 69 69Z" fill="#fff" stroke="#2A1E3F" stroke-width="2" stroke-linejoin="round"/>
+
+<path d="M35 50 C35 31 47 22 60 22 C73 22 85 31 85 50Z" fill="#2563EB"/><rect x="33" y="45" width="54" height="10" rx="5" fill="#2563EB" opacity="0.8"/><rect x="33" y="45" width="54" height="10" rx="5" fill="#fff" opacity="0.18"/><circle cx="60" cy="20" r="5" fill="#2563EB"/>
+</g>
+</svg>

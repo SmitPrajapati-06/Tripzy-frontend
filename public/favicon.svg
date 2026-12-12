@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 28 480 480" role="img" aria-label="Tripzy">
+  <defs>
+    <linearGradient id="tz-purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#4C1D95"/>
+    </linearGradient>
+    <linearGradient id="tz-orange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDBA74"/>
+      <stop offset="0.55" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#F43F5E"/>
+    </linearGradient>
+    <clipPath id="tz-pin">
+      <path d="M256 482 C228 436 112 330 112 206 C112 126 176 62 256 62 C336 62 400 126 400 206 C400 330 284 436 256 482Z"/>
+    </clipPath>
+    <clipPath id="tz-top"><path d="M0 0 H512 V262 L0 300Z"/></clipPath>
+  </defs>
+  <path d="M256 504 C222 452 88 342 88 206 C88 112 164 38 256 38 C348 38 424 112 424 206 C424 342 290 452 256 504Z" fill="#4C1D95"/>
+  <path d="M256 494 C224 446 98 338 98 206 C98 118 170 48 256 48 C342 48 414 118 414 206 C414 338 288 446 256 494Z" fill="#fff"/>
+  <g clip-path="url(#tz-pin)">
+    <rect width="512" height="512" fill="url(#tz-orange)"/>
+    <path d="M0 0 H512 V262 L0 300Z" fill="url(#tz-purple)"/>
+    <g clip-path="url(#tz-top)">
+    <g fill="#fff">
+      <circle cx="170" cy="182" r="31"/>
+      <path d="M106 286 C106 238 134 218 170 218 C206 218 234 238 234 286Z"/>
+      <circle cx="342" cy="182" r="31"/>
+      <path d="M278 286 C278 238 306 218 342 218 C378 218 406 238 406 286Z"/>
+    </g>
+    <g fill="#fff" stroke="url(#tz-purple)" stroke-width="10">
+      <circle cx="256" cy="160" r="44"/>
+      <path d="M170 300 C170 234 208 206 256 206 C304 206 342 234 342 300Z"/>
+    </g>
+    </g>
+    <path d="M0 300 L512 262" stroke="#fff" stroke-width="12"/>
+  </g>
+</svg>

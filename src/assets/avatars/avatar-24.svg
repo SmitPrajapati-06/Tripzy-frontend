@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Vihaan avatar">
+<defs>
+<linearGradient id="a24bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FED7AA"/><stop offset="1" stop-color="#FDE68A"/></linearGradient>
+<clipPath id="a24c"><circle cx="60" cy="60" r="60"/></clipPath>
+</defs>
+<g clip-path="url(#a24c)">
+<rect width="120" height="120" fill="url(#a24bg)"/>
+<circle cx="18" cy="22" r="14" fill="#fff" opacity="0.25"/>
+
+<path d="M18 122 C20 99 38 90 60 90 C82 90 100 99 102 122Z" fill="#F97316"/>
+<path d="M50 90 Q60 99 70 90" fill="#fff" opacity="0.25"/>
+<rect x="52" y="76" width="16" height="16" rx="6" fill="#F6C7A3"/>
+<rect x="52" y="80" width="16" height="6" fill="#000" opacity="0.08"/>
+<ellipse cx="37.5" cy="62" rx="4.5" ry="6" fill="#F6C7A3"/>
+<ellipse cx="82.5" cy="62" rx="4.5" ry="6" fill="#F6C7A3"/>
+<ellipse cx="60" cy="58" rx="22.5" ry="25" fill="#F6C7A3"/>
+<path d="M37 56 C35 44 38 36 40 33 L44 37 L46 27 L52 33 L56 23 L61 32 L66 23 L70 33 L76 27 L77 37 L81 33 C84 38 85 46 83 56 C78 46 70 41 60 41 C50 41 42 46 37 56Z" fill="#6B3F1F"/>
+<circle cx="45" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+<circle cx="75" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+
+<circle cx="51" cy="60" r="2.8" fill="#2A1E3F"/><path d="M65 61 Q69 56 73 61" fill="none" stroke="#2A1E3F" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M51 69 Q60 81 69 69Z" fill="#fff" stroke="#2A1E3F" stroke-width="2" stroke-linejoin="round"/>
+<path d="M42 55 H58 V61 C58 65 55 67 51 67 C46 67 42 65 42 61Z M62 55 H78 V61 C78 65 75 67 70 67 C65 67 62 65 62 61Z" fill="#2A1E3F"/><path d="M58 57 L62 57" stroke="#2A1E3F" stroke-width="2"/><path d="M45 57 L49 57" stroke="#fff" stroke-width="1.5" opacity="0.6" stroke-linecap="round"/>
+
+</g>
+</svg>

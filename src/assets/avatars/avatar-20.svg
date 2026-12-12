@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Rosa avatar">
+<defs>
+<linearGradient id="a20bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBCFE8"/><stop offset="1" stop-color="#DDD6FE"/></linearGradient>
+<clipPath id="a20c"><circle cx="60" cy="60" r="60"/></clipPath>
+</defs>
+<g clip-path="url(#a20c)">
+<rect width="120" height="120" fill="url(#a20bg)"/>
+<circle cx="18" cy="22" r="14" fill="#fff" opacity="0.25"/>
+<circle cx="35" cy="38" r="12" fill="#7C2D12"/><circle cx="85" cy="38" r="12" fill="#7C2D12"/>
+<path d="M18 122 C20 99 38 90 60 90 C82 90 100 99 102 122Z" fill="#10B981"/>
+<path d="M50 90 Q60 99 70 90" fill="#fff" opacity="0.25"/>
+<rect x="52" y="76" width="16" height="16" rx="6" fill="#C88A5C"/>
+<rect x="52" y="80" width="16" height="6" fill="#000" opacity="0.08"/>
+<ellipse cx="37.5" cy="62" rx="4.5" ry="6" fill="#C88A5C"/>
+<ellipse cx="82.5" cy="62" rx="4.5" ry="6" fill="#C88A5C"/>
+<ellipse cx="60" cy="58" rx="22.5" ry="25" fill="#C88A5C"/>
+<path d="M37 55 C36 37 47 30 60 30 C73 30 84 37 83 55 C78 45 70 41 60 41 C50 41 42 45 37 55Z" fill="#7C2D12"/>
+<circle cx="45" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+<circle cx="75" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+
+<circle cx="51" cy="60" r="2.8" fill="#2A1E3F"/><path d="M65 61 Q69 56 73 61" fill="none" stroke="#2A1E3F" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M52 70 Q60 77 68 70" fill="none" stroke="#2A1E3F" stroke-width="2.4" stroke-linecap="round"/>
+<g fill="#9A5B3C" opacity="0.55"><circle cx="46" cy="66" r="0.9"/><circle cx="49" cy="68" r="0.9"/><circle cx="44" cy="69" r="0.9"/><circle cx="74" cy="66" r="0.9"/><circle cx="71" cy="68" r="0.9"/><circle cx="76" cy="69" r="0.9"/></g><circle cx="37.5" cy="71" r="2.6" fill="#FBBF24"/><circle cx="82.5" cy="71" r="2.6" fill="#FBBF24"/>
+
+</g>
+</svg>

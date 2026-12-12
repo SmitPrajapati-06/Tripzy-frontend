@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Kabir avatar">
+<defs>
+<linearGradient id="a23bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#99F6E4"/><stop offset="1" stop-color="#BBF7D0"/></linearGradient>
+<clipPath id="a23c"><circle cx="60" cy="60" r="60"/></clipPath>
+</defs>
+<g clip-path="url(#a23c)">
+<rect width="120" height="120" fill="url(#a23bg)"/>
+<circle cx="18" cy="22" r="14" fill="#fff" opacity="0.25"/>
+
+<path d="M18 122 C20 99 38 90 60 90 C82 90 100 99 102 122Z" fill="#334155"/>
+<path d="M50 90 Q60 99 70 90" fill="#fff" opacity="0.25"/>
+<rect x="52" y="76" width="16" height="16" rx="6" fill="#9D6440"/>
+<rect x="52" y="80" width="16" height="6" fill="#000" opacity="0.08"/>
+<ellipse cx="37.5" cy="62" rx="4.5" ry="6" fill="#9D6440"/>
+<ellipse cx="82.5" cy="62" rx="4.5" ry="6" fill="#9D6440"/>
+<ellipse cx="60" cy="58" rx="22.5" ry="25" fill="#9D6440"/>
+<path d="M38 54 C37 38 48 31 60 31 C72 31 83 38 82 54 C78 45 70 41 60 41 C50 41 42 45 38 54Z" fill="#1F1A24" opacity="0.85"/>
+<circle cx="45" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+<circle cx="75" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+<path d="M38 64 C40 82 50 88 60 88 C70 88 80 82 82 64 C78 74 72 78 60 78 C48 78 42 74 38 64Z" fill="#1F1A24"/>
+<circle cx="51" cy="60" r="2.8" fill="#2A1E3F"/><circle cx="69" cy="60" r="2.8" fill="#2A1E3F"/><circle cx="52" cy="59" r="0.9" fill="#fff"/><circle cx="70" cy="59" r="0.9" fill="#fff"/>
+<path d="M53 71 Q61 75 68 68" fill="none" stroke="#2A1E3F" stroke-width="2.4" stroke-linecap="round"/>
+
+
+</g>
+</svg>

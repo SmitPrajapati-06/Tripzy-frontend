@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Ezra avatar">
+<defs>
+<linearGradient id="a18bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A5F3FC"/><stop offset="1" stop-color="#C4B5FD"/></linearGradient>
+<clipPath id="a18c"><circle cx="60" cy="60" r="60"/></clipPath>
+</defs>
+<g clip-path="url(#a18c)">
+<rect width="120" height="120" fill="url(#a18bg)"/>
+<circle cx="18" cy="22" r="14" fill="#fff" opacity="0.25"/>
+
+<path d="M18 122 C20 99 38 90 60 90 C82 90 100 99 102 122Z" fill="#F43F5E"/>
+<path d="M50 90 Q60 99 70 90" fill="#fff" opacity="0.25"/>
+<rect x="52" y="76" width="16" height="16" rx="6" fill="#E3A97C"/>
+<rect x="52" y="80" width="16" height="6" fill="#000" opacity="0.08"/>
+<ellipse cx="37.5" cy="62" rx="4.5" ry="6" fill="#E3A97C"/>
+<ellipse cx="82.5" cy="62" rx="4.5" ry="6" fill="#E3A97C"/>
+<ellipse cx="60" cy="58" rx="22.5" ry="25" fill="#E3A97C"/>
+<path d="M36 58 C33 34 50 25 65 27 C80 29 87 41 84 57 C79 45 63 37 45 50 C41 53 38 55 36 58Z" fill="#3B2219"/>
+<circle cx="45" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+<circle cx="75" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+
+<path d="M47 61 Q51 56 55 61" fill="none" stroke="#2A1E3F" stroke-width="2.4" stroke-linecap="round"/><path d="M65 61 Q69 56 73 61" fill="none" stroke="#2A1E3F" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M51 69 Q60 81 69 69Z" fill="#fff" stroke="#2A1E3F" stroke-width="2" stroke-linejoin="round"/>
+
+<path d="M36 50 C36 32 47 25 60 25 C73 25 84 32 84 50Z" fill="#F43F5E"/><path d="M60 47 L95 50 C95 54 88 55 80 54 L60 52Z" fill="#F43F5E"/><path d="M36 50 L84 50 L84 52 L36 52Z" fill="#000" opacity="0.15"/>
+</g>
+</svg>

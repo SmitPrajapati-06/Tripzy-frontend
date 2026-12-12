@@ -1,0 +1,77 @@
+[
+  {
+    "id": "cover-beach",
+    "name": "Sunny Beach",
+    "category": "Beach"
+  },
+  {
+    "id": "cover-mountains",
+    "name": "Misty Peaks",
+    "category": "Mountains"
+  },
+  {
+    "id": "cover-road-trip",
+    "name": "Open Road",
+    "category": "Road Trip"
+  },
+  {
+    "id": "cover-camping",
+    "name": "Starry Campsite",
+    "category": "Camping"
+  },
+  {
+    "id": "cover-family",
+    "name": "Family Getaway",
+    "category": "Family Vacation"
+  },
+  {
+    "id": "cover-picnic",
+    "name": "Park Picnic",
+    "category": "Picnic"
+  },
+  {
+    "id": "cover-adventure",
+    "name": "Sky Adventure",
+    "category": "Adventure"
+  },
+  {
+    "id": "cover-city",
+    "name": "City Lights",
+    "category": "City Tour"
+  },
+  {
+    "id": "cover-party",
+    "name": "Party Night",
+    "category": "Party"
+  },
+  {
+    "id": "cover-travel",
+    "name": "Wanderlust",
+    "category": "General Travel"
+  },
+  {
+    "id": "cover-heritage",
+    "name": "Royal Heritage",
+    "category": "Heritage"
+  },
+  {
+    "id": "cover-friends",
+    "name": "Squad Goals",
+    "category": "Friends Trip"
+  },
+  {
+    "id": "cover-trekking",
+    "name": "Summit Trail",
+    "category": "Trekking"
+  },
+  {
+    "id": "cover-train",
+    "name": "Rail Journey",
+    "category": "By Train"
+  },
+  {
+    "id": "cover-chill",
+    "name": "Chill Vibes",
+    "category": "Chill"
+  }
+]

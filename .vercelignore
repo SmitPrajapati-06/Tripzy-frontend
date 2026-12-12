@@ -1,0 +1,7 @@
+e2e
+test-results
+playwright-report
+brand
+scripts
+.env*
+!.env.example

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Zuri avatar">
+<defs>
+<linearGradient id="a3bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDE68A"/><stop offset="1" stop-color="#FCA5A5"/></linearGradient>
+<clipPath id="a3c"><circle cx="60" cy="60" r="60"/></clipPath>
+</defs>
+<g clip-path="url(#a3c)">
+<rect width="120" height="120" fill="url(#a3bg)"/>
+<circle cx="18" cy="22" r="14" fill="#fff" opacity="0.25"/>
+<circle cx="60" cy="48" r="31" fill="#1F1A24"/>
+<path d="M18 122 C20 99 38 90 60 90 C82 90 100 99 102 122Z" fill="#F97316"/>
+<path d="M50 90 Q60 99 70 90" fill="#fff" opacity="0.25"/>
+<rect x="52" y="76" width="16" height="16" rx="6" fill="#9D6440"/>
+<rect x="52" y="80" width="16" height="6" fill="#000" opacity="0.08"/>
+<ellipse cx="37.5" cy="62" rx="4.5" ry="6" fill="#9D6440"/>
+<ellipse cx="82.5" cy="62" rx="4.5" ry="6" fill="#9D6440"/>
+<ellipse cx="60" cy="58" rx="22.5" ry="25" fill="#9D6440"/>
+<path d="M38 52 C40 41 50 36 60 36 C70 36 80 41 82 52 C75 47 68 45 60 45 C52 45 45 47 38 52Z" fill="#1F1A24"/>
+<circle cx="45" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+<circle cx="75" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+
+<circle cx="51" cy="60" r="2.8" fill="#2A1E3F"/><circle cx="69" cy="60" r="2.8" fill="#2A1E3F"/><path d="M47 57 L49 58.5 M73 57 L71 58.5" stroke="#2A1E3F" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M52 70 Q60 77 68 70" fill="none" stroke="#2A1E3F" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="37.5" cy="71" r="2.6" fill="#FBBF24"/><circle cx="82.5" cy="71" r="2.6" fill="#FBBF24"/>
+
+</g>
+</svg>

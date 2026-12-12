@@ -1,0 +1,141 @@
+@import '@fontsource-variable/plus-jakarta-sans';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Brand: electric violet, with hot-pink and mint accents. */
+  --color-brand-50: #f5f3ff;
+  --color-brand-100: #ede9fe;
+  --color-brand-200: #ddd6fe;
+  --color-brand-300: #c4b5fd;
+  --color-brand-400: #a78bfa;
+  --color-brand-500: #8b5cf6;
+  --color-brand-600: #7c3aed;
+  --color-brand-700: #6d28d9;
+  --color-brand-800: #5b21b6;
+  --color-brand-900: #4c1d95;
+  --color-brand-950: #2e1065;
+
+  --color-ink: #1c1433;
+  --color-ink-soft: #5b5470;
+  --color-surface: #fbfaff;
+
+  --color-pop-pink: #ec4899;
+  --color-pop-mint: #34d399;
+  --color-pop-sun: #fbbf24;
+  --color-pop-coral: #f97362;
+  --color-pop-peach: #ffe8df;
+
+  --shadow-soft: 0 1px 2px rgb(28 20 51 / 0.04), 0 8px 24px -6px rgb(76 29 149 / 0.12);
+  --shadow-glow: 0 10px 30px -8px rgb(124 58 237 / 0.55);
+
+  --animate-fade-up: fade-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-pop: pop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  --animate-float: float 7s ease-in-out infinite;
+
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pop {
+    from { opacity: 0; transform: scale(0.85); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-14px) rotate(3deg); }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply min-h-dvh bg-surface font-sans text-ink antialiased;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-500;
+  }
+  /* iOS zooms inputs below 16px; keep inputs at 16px on small screens. */
+  input, select, textarea {
+    font-size: max(16px, 1em);
+  }
+}
+
+/* Large monitors: scale the whole rem-based UI up so it doesn't look tiny. */
+@media (min-width: 1920px) {
+  html { font-size: 112.5%; }
+}
+@media (min-width: 2400px) {
+  html { font-size: 125%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* --- Loading, micro-interactions, celebrations ------------------------------------------- */
+
+/* Skeletons: a soft light passing over. Only transforms move, so it stays smooth on slow phones. */
+.tz-shimmer {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-brand-100);
+}
+.tz-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.65), transparent);
+  transform: translateX(-100%);
+  animation: tz-shimmer 1.6s ease-in-out infinite;
+}
+@keyframes tz-shimmer { to { transform: translateX(100%); } }
+
+/* Loaders take their space at once but stay invisible for a blink: fast answers never flash them. */
+.tz-delayed { animation: tz-appear 0.2s 0.15s both; }
+@keyframes tz-appear { from { opacity: 0; } to { opacity: 1; } }
+
+/* Cards of a grid arrive one after the other. */
+.tz-stagger > * { animation: fade-up 0.4s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.tz-stagger > :nth-child(2) { animation-delay: 50ms; }
+.tz-stagger > :nth-child(3) { animation-delay: 100ms; }
+.tz-stagger > :nth-child(4) { animation-delay: 150ms; }
+.tz-stagger > :nth-child(n + 5) { animation-delay: 200ms; }
+
+/* A row that is new, or that someone just changed. */
+.tz-new { animation: tz-new 0.55s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.tz-changed > * { animation: tz-changed 1.4s ease-out; }
+@keyframes tz-new { from { opacity: 0; transform: translateY(-14px) scale(0.97); } }
+@keyframes tz-changed { 0%, 40% { background-color: var(--color-brand-100); } }
+
+/* Dialogs */
+.tz-backdrop { animation: tz-appear 0.2s both; }
+.tz-dialog { animation: tz-dialog 0.28s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.tz-closing .tz-backdrop { animation: tz-vanish 0.16s both; }
+.tz-closing .tz-dialog { animation: tz-dialog-out 0.16s ease-in both; }
+@keyframes tz-dialog { from { opacity: 0; transform: translateY(24px) scale(0.97); } }
+@keyframes tz-vanish { to { opacity: 0; } }
+@keyframes tz-dialog-out { to { opacity: 0; transform: translateY(16px) scale(0.98); } }
+
+/* Celebrations */
+.tz-cheer { animation: tz-cheer 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) backwards; }
+@keyframes tz-cheer { from { opacity: 0; transform: translateY(20px) scale(0.85); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .tz-shimmer::after { display: none; }
+  .tz-delayed { animation-delay: 0s; }
+  /* Still shows that something is going on, without anything spinning. */
+  .tz-spinner {
+    animation: tz-breathe 1.6s ease-in-out infinite !important;
+  }
+}
+@keyframes tz-breathe { 50% { opacity: 0.35; } }

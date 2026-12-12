@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Sky avatar">
+<defs>
+<linearGradient id="a7bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DDD6FE"/><stop offset="1" stop-color="#A5B4FC"/></linearGradient>
+<clipPath id="a7c"><circle cx="60" cy="60" r="60"/></clipPath>
+</defs>
+<g clip-path="url(#a7c)">
+<rect width="120" height="120" fill="url(#a7bg)"/>
+<circle cx="18" cy="22" r="14" fill="#fff" opacity="0.25"/>
+<path d="M32 62 C30 33 46 25 60 25 C74 25 90 33 88 62 C88 74 84 80 80 82 L40 82 C36 80 32 74 32 62Z" fill="#8B5CF6"/>
+<path d="M18 122 C20 99 38 90 60 90 C82 90 100 99 102 122Z" fill="#14B8A6"/>
+<path d="M50 90 Q60 99 70 90" fill="#fff" opacity="0.25"/>
+<rect x="52" y="76" width="16" height="16" rx="6" fill="#F6C7A3"/>
+<rect x="52" y="80" width="16" height="6" fill="#000" opacity="0.08"/>
+<ellipse cx="37.5" cy="62" rx="4.5" ry="6" fill="#F6C7A3"/>
+<ellipse cx="82.5" cy="62" rx="4.5" ry="6" fill="#F6C7A3"/>
+<ellipse cx="60" cy="58" rx="22.5" ry="25" fill="#F6C7A3"/>
+<path d="M37 56 C38 37 49 30 61 30 C73 30 83 38 83 56 C74 50 70 42 64 39 C58 46 47 52 37 56Z" fill="#8B5CF6"/>
+<circle cx="45" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+<circle cx="75" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+
+<circle cx="51" cy="60" r="2.8" fill="#2A1E3F"/><path d="M65 61 Q69 56 73 61" fill="none" stroke="#2A1E3F" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M51 69 Q60 81 69 69Z" fill="#fff" stroke="#2A1E3F" stroke-width="2" stroke-linejoin="round"/>
+<path d="M95 24 L97 30 L103 32 L97 34 L95 40 L93 34 L87 32 L93 30Z" fill="#fff" opacity="0.9"/>
+
+</g>
+</svg>

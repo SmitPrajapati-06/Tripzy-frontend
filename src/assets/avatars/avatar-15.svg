@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Lola avatar">
+<defs>
+<linearGradient id="a15bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DDD6FE"/><stop offset="1" stop-color="#A5B4FC"/></linearGradient>
+<clipPath id="a15c"><circle cx="60" cy="60" r="60"/></clipPath>
+</defs>
+<g clip-path="url(#a15c)">
+<rect width="120" height="120" fill="url(#a15bg)"/>
+<circle cx="18" cy="22" r="14" fill="#fff" opacity="0.25"/>
+<path d="M32 62 C30 33 46 25 60 25 C74 25 90 33 88 62 C88 74 84 80 80 82 L40 82 C36 80 32 74 32 62Z" fill="#BE185D"/>
+<path d="M18 122 C20 99 38 90 60 90 C82 90 100 99 102 122Z" fill="#F59E0B"/>
+<path d="M50 90 Q60 99 70 90" fill="#fff" opacity="0.25"/>
+<rect x="52" y="76" width="16" height="16" rx="6" fill="#E3A97C"/>
+<rect x="52" y="80" width="16" height="6" fill="#000" opacity="0.08"/>
+<ellipse cx="37.5" cy="62" rx="4.5" ry="6" fill="#E3A97C"/>
+<ellipse cx="82.5" cy="62" rx="4.5" ry="6" fill="#E3A97C"/>
+<ellipse cx="60" cy="58" rx="22.5" ry="25" fill="#E3A97C"/>
+<path d="M37 56 C38 37 49 30 61 30 C73 30 83 38 83 56 C74 50 70 42 64 39 C58 46 47 52 37 56Z" fill="#BE185D"/>
+<circle cx="45" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+<circle cx="75" cy="67" r="4.2" fill="#FB7185" opacity="0.35"/>
+
+<circle cx="51" cy="60" r="2.8" fill="#2A1E3F"/><circle cx="69" cy="60" r="2.8" fill="#2A1E3F"/><circle cx="52" cy="59" r="0.9" fill="#fff"/><circle cx="70" cy="59" r="0.9" fill="#fff"/>
+<ellipse cx="60" cy="72" rx="4.5" ry="3.5" fill="#2A1E3F"/><ellipse cx="60" cy="73.6" rx="2.6" ry="1.5" fill="#F87171"/>
+<g fill="none" stroke="#2A1E3F" stroke-width="2"><circle cx="51" cy="60" r="7"/><circle cx="69" cy="60" r="7"/><path d="M58 60 L62 60"/></g>
+
+</g>
+</svg>
